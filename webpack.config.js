@@ -20,7 +20,7 @@ module.exports = {
   },
   plugins: [
     new ModuleFederationPlugin({
-      name: 'auth',
+      name: "reporting",
       filename: 'remoteEntry.js',
       exposes: {
         './ReportDashboard': './src/components/ReportDashboard'
